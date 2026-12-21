@@ -1,0 +1,259 @@
+﻿BABY- UND TIERNAMEN WÜRFELN
+Mishka Midsummer · Baby Name Dice 0.7.0
+Für Die Sims 2 Ultimate Collection · SP9 1.17.0.66 · Windows
+
+KI-HINWEIS
+
+Diese Mod wurde vollständig von KI generiert, einschließlich des
+Quellcodes, der Tests und der Dokumentation. Die Schrift und die als
+Referenz verwendeten Grafiken stammen von den angegebenen Urhebern.
+
+SPIELTEST
+
+Der Babydialog wurde mit Version 0.5.2 und der Tierdialog mit Version
+0.6.0 erfolgreich im Spiel getestet. Die vier Designs in Version 0.7.0
+wurden mit beiden UC-Programmversionen in x86-Emulation geprüft. Der
+Spieltest für die Designauswahl steht noch aus.
+
+INSTALLATION
+
+1. Spiel schließen und eine Sicherungskopie der Nachbarschaft anlegen.
+2. Die beiden Dateien aus der ZIP zusammen in den passenden Ordner
+   kopieren. Nur eine Version der ASI gleichzeitig laden. Bei einer
+   angepassten INI die bisherigen Pfade übernehmen oder den Abschnitt
+   [UI] zur vorhandenen INI hinzufügen.
+
+   Bei Sims2RPC
+   ...\Fun with Pets\SP9\TSBin\mods\
+
+   Bei Ultimate ASI Loader mit dsound.dll im Spielordner
+   ...\Fun with Pets\SP9\TSBin\
+
+3. Die Namensdatei bleibt im Downloads-Ordner. Wer die Spielnamen nutzt,
+   braucht keine zusätzliche Package-Datei. Ein ASI-Loader ist erforderlich.
+   Genesis und Additional CAS Options sind keine Voraussetzung.
+4. Eine vorhandene TwoJeffs-Installation bleibt unverändert. Für Drillinge
+   und Vierlinge genau eine Fassung von Triplets & Quads in Downloads
+   verwenden. Die ASI verändert die Anzahl der Babys und die Chancen
+   für Mehrlinge nicht. Die TwoJeffs-Packages sind separat erhältlich.
+
+DESIGN WÄHLEN
+
+Die Datei MishkaMidsummer_BabyNameDice_UC.ini liegt neben der ASI.
+Unter [UI] den Wert der Zeile Theme=Classic ändern und das Spiel neu
+starten. Die Einstellung gilt für alle Baby- und Tierdialoge dieser Mod.
+
+[UI]
+Theme=Classic
+
+Classic    Klassisches Blau mit türkisfarbenen Feldern (Standard)
+Starship   Dunkle Oberfläche mit heller Schrift und mintfarbenen Akzenten
+Clean      Helle Oberfläche mit feinen Konturen
+Pink       Rosafarbene Oberfläche mit dunkelroter Schrift
+
+Groß- und Kleinschreibung spielen keine Rolle. Fehlt die INI oder ist
+der Wert unbekannt, wird Classic verwendet. Es ist keine zusätzliche
+UI-Mod erforderlich. Die Spielsprache bleibt davon unabhängig.
+
+TIERNAMEN
+
+Ein bis vier Welpen oder Kätzchen erscheinen in einem Fenster. Jedes Tier
+hat ein eigenes Namensfeld, einen Anfangsbuchstaben und einen Würfel.
+Bei der Umbenennung eines älteren Hundes oder einer älteren Katze über
+denselben Spieldialog ist der bisherige Name bereits eingetragen.
+
+• Namen direkt eingeben oder den Würfel anklicken.
+• Einen Buchstaben eintippen oder „Zufall“ anklicken. Das ändert nur den
+  Anfangsbuchstaben. Der Name bleibt stehen.
+• Mit dem Würfel oder der Eingabetaste im Buchstabenfeld einen passenden
+  Namen auswählen. Ein leeres Buchstabenfeld erlaubt alle Anfangsbuchstaben.
+• „Zurück“ gilt nur für das jeweilige Tier. Nach „Zufall“ wird der letzte
+  Buchstabe wiederhergestellt.
+• Der Würfel überspringt Namen, die im selben Wurf schon bei einem anderen
+  Tier stehen. Von Hand lässt sich derselbe Name mehrfach eingeben.
+• Die Namen gemeinsam bestätigen. Bei einer ungültigen Eingabe bleiben
+  alle Felder zur Korrektur offen. Tiere haben kein Nachnamensfeld.
+
+Eine kombinierte Live.package mit Sim- und Tiernamen bleibt in Downloads.
+Unter „Tiernamen“ lässt sich auch eine eigene Package auswählen. Mit
+„Spielnamen“ werden die Tiernamen der Installation verwendet. Die Auswahl
+für Tiere und die für Babys bleiben während der Sitzung getrennt.
+
+BABYNAMEN
+
+Der Dialog öffnet sich bei der Namensvergabe
+für ein oder zwei menschliche Babys pro Fenster. Bei Zwillingen werden
+beide Namen zusammen bestätigt. Bei mehr als zwei Babys folgt die zweite
+Abfrage von TwoJeffs mit derselben Oberfläche.
+
+• Vorname frei eintippen. Der Name darf auch außerhalb der Liste liegen.
+• Einen Buchstaben neben „Zufall“ eingeben. Die Zahl rechts zeigt die
+  Treffer. Der eingegebene Name bleibt zunächst unverändert.
+• Auf den Würfel neben dem Vornamen klicken oder im Buchstabenfeld
+  die Eingabetaste drücken. Jeder weitere Wurf behält den Filter bei.
+  Bei leerem Feld stehen alle Vornamen zur Auswahl. Ä, Ö und Ü zählen
+  eigenständig. Bei null Treffern bleibt die manuelle Eingabe möglich.
+• „Zufall“ wählt nur einen Anfangsbuchstaben, für den es passende Namen
+  gibt. Vor- und Nachname bleiben stehen. Ein weiterer Klick wechselt
+  den Buchstaben, sofern es mehrere Möglichkeiten gibt.
+• „Zurück“ macht bis zu 32 Würfe pro Baby rückgängig. Nach „Zufall“
+  stellt es nur den vorherigen Buchstaben wieder her.
+• Bei Zwillingen schließt der Würfel den Namen des anderen Babys aus.
+  Eigene Eingaben bleiben frei. Beide Namen werden vor der Übernahme
+  geprüft. Gekürzte oder unzulässige Eingaben bleiben zur Korrektur offen.
+• Die gewählte Namensdatei bleibt für die laufende Sitzung ausgewählt.
+
+NACHNAME FÜR JEDES BABY
+
+Der aktuelle Nachname des Babys ist vorausgewählt. Das Auswahlfeld rechts
+neben dem Nachnamen bietet je nach verfügbaren Spieldaten folgende Einträge.
+
+• Mutter oder Vater übernimmt den jeweiligen Nachnamen in das Textfeld.
+• Eigener Name öffnet die freie Eingabe. Direktes Tippen im Nachnamensfeld
+  wechselt ebenfalls zu dieser Option. Auch Doppelnamen sind möglich.
+• Spielvorgabe erhält einen Nachnamen, der keinem erkannten Elternnamen
+  entspricht. Ein Elternname, der bereits der Vorgabe entspricht, ist
+  direkt vorausgewählt.
+
+Die Mod verwendet die bei der genetischen Erzeugung übergebenen Eltern.
+Bei zwei Müttern oder zwei Vätern werden die Optionen nummeriert. Die
+genetischen Eltern können vom Stammbaum abweichen, etwa bei einer Spende.
+Für jeden Elternteil mit lesbarem Nachnamen steht eine Option zur Verfügung.
+Bei fehlender Zuordnung bleiben die Spielvorgabe und die eigene Eingabe.
+Ist schon der bisherige Nachname des Babys unlesbar, bleibt er unverändert.
+
+Der Würfel betrifft nur den Vornamen. Ein eigener Nachname bleibt beim
+Wechsel zwischen den Optionen, beim Würfeln und beim Wechsel der Liste
+im aktuellen Fenster erhalten. Leere eigene Nachnamen werden abgewiesen.
+
+DRILLINGE UND VIERLINGE MIT TWOJEFFS
+
+• Drillinge. Erst Baby 1 und 2 benennen, dann Baby 3.
+• Vierlinge. Erst Baby 1 und 2 benennen, dann Baby 3 und 4.
+• „Bestätigen und weiter“ schließt den ersten Teil verbindlich ab.
+  „Zurück“ macht Würfe im aktuellen Fenster rückgängig. Es öffnet
+  den bereits abgeschlossenen Teil nicht erneut.
+• Beim zweiten Teil schließt der Würfel die bestätigten Vornamen des
+  ersten Teils aus, wenn die Baby-IDs und Profile zusammenpassen.
+  Bei einer freien Eingabe darf derselbe Name erneut verwendet werden.
+• Ohne eindeutige Verbindung behandelt die Mod jede Anfrage eigenständig.
+  Die Benennung funktioniert auch ohne installierte Mehrlingsmod.
+
+Geprüft wurden die Fassungen für Apartment Life aus dem Simbology-Archiv.
+Die Dateien werden hier nur als Referenz für den Test genannt.
+
+Triplets & Quads
+https://simfileshare.net/download/1794561/
+Triplets & Quads – Random Only
+https://simfileshare.net/download/1794562/
+
+AUTOMATISCHE SPRACHE
+
+Für beide Sprachen genügt dieselbe ASI. Beim Öffnen liest die Mod die
+aktuelle Spielsprache. Bei deutscher Spielsprache erscheint der Dialog
+auf Deutsch. Für Englisch und alle übrigen Sprachen erscheint er auf
+Englisch. Es gibt keinen Sprachknopf und keine Spracheinstellung in der INI.
+
+Wenn die laufende Spielversion keine gültige Sprachkennung meldet, liest
+die Mod die Spracheinstellung der Ultimate Collection aus der Windows-
+Registrierung. Sie ändert dort nichts. Fehlen beide Angaben, erscheint
+der Dialog auf Englisch.
+
+NAMENSLISTE
+
+„Spielnamen“ liest die mitgelieferte Live.package der Installation.
+„Package wählen ...“ öffnet die Dateiauswahl. Dort lässt sich auch eine
+umbenannte Datei wie Live(7).package auswählen. Bei einer ungeeigneten
+Datei bleibt die bisherige Auswahl erhalten.
+
+Die automatische Suche prüft zuerst Live.package im Downloads-Ordner,
+dann Unterordner und übliche Namensvarianten. Beim ersten Öffnen kann
+die Suche in großen Downloads-Ordnern dauern. Bei mehreren Listen die
+gewünschte Datei einmal auswählen oder in der optionalen INI festlegen.
+Die Suche bildet die Ladereihenfolge anderer Mods nicht nach.
+
+Für Tiere liest die Mod die STR#-Tabellen 0xEA und 0xEB im Format 0xFFFD
+mit den Bezeichnungen „EP4 Pet Names - Male“ und „EP4 Pet Names - Female“.
+Fehlt die passende Liste für ein Geschlecht, sucht die Mod dafür in den
+Spieldateien nach Tiernamen. Ist auch dort keine passende Liste verfügbar,
+bleibt die freie Eingabe möglich.
+
+Für Babys eignen sich Sims-2-Namensmods mit den STR#-Vornamenstabellen
+0x96 und 0x97 im Format 0xFFFD und den üblichen internen Bezeichnungen
+„Male first names“ und „Female first names“. Bei fehlender Liste für ein
+Geschlecht kommen für dieses Baby die Spielnamen zum Einsatz. Bei fehlender
+Sprachfassung versucht die Mod zuerst Englisch und anschließend andere
+verfügbare Sprachen. Die Sprache der Namensliste hat keinen Einfluss auf
+die Sprache des Dialogs.
+
+Die Mod liest die gewählte Datei bei jedem Öffnen des Dialogs neu ein.
+Leere, doppelte und bestimmte fehlerhafte Einträge werden übersprungen.
+Die Mod verändert weder Namensdateien noch die Spielinstallation.
+
+WÜRFEL
+
+Der Würfel verwendet dieselbe Bildreferenz wie die Zufallsknöpfe in
+LordCrumps’ Additional CAS Options 3.8. Die Grafik wird direkt aus den
+lokalen UI-Packages gelesen. Fehlt sie oder kann Windows sie nicht laden,
+erscheint ein eigener Knopf mit fünf Punkten.
+
+Die englischen Bilder im GitHub-Ordner Vorschau/CAS zeigen den Doppelwürfel aus
+LordCrumps’ veröffentlichter CAS-Galerie. Die übrigen Vorschauen
+zeigen den Ersatzknopf. Alle Bilder sind offline gerendert. Das Spiel
+lädt die lokale Grafik unabhängig von den Vorschaubildern.
+
+OPTIONALE EINSTELLUNGEN
+
+Die Pfade stehen in der mitgelieferten INI unter [BabyNameDice].
+Die mitgelieferten Standardwerte benötigen keine Anpassung.
+
+Source=Auto      Gefundene Namensdatei bevorzugen
+Source=Game      Mit den Spielnamen starten
+Downloads=       Absoluter Pfad zu einem abweichenden Downloads-Ordner
+NamesPackage=    Absoluter Pfad oder Pfad relativ zu Downloads
+PetNamesPackage= Optionaler Pfad für eine gesonderte Tiernamensdatei
+DicePackage=     Absoluter Pfad zu einer UI-Package mit der Würfelgrafik
+
+Beispiel für einen relativen Pfad
+NamesPackage=Namen\Live(7).package
+
+Bei einer kombinierten Namensdatei genügt NamesPackage. PetNamesPackage
+kann leer bleiben. Beide Pfade können relativ zu Downloads angegeben werden.
+Für Pfade mit Sonderzeichen die INI als UTF-16 LE mit BOM speichern.
+
+GRENZEN UND DIAGNOSE
+
+Der Dialog verwendet ein eigenes Windows-Fenster im gewählten Design.
+Der ursprüngliche Spielcontroller prüft und übernimmt die Namen. Auch
+eine Adoption kann dieselbe Routine verwenden. Eigene Dialoge anderer Mods und
+die Benennung von Objekten bleiben unverändert. Die Legacy Collection
+wird nicht unterstützt. Die Eingabegrenze beträgt 64 UTF-16-Codeeinheiten.
+Das Spiel kann eine kürzere Grenze vorgeben.
+
+Esc kehrt zur Eingabe zurück. Alt+F4 im Namensfenster verwirft den Entwurf
+und öffnet die ursprüngliche Namensvergabe. Bei einem Fehler beim Aufbau
+steht ebenfalls der Spielablauf zur Verfügung.
+
+Protokoll unter %TEMP%\MishkaMidsummer_BabyNameDice.log
+
+„Baby Name Dice 0.7.0 active (UC).“ zeigt die Aktivierung an.
+„Pet names confirmed.“ meldet die Übernahme der Tiernamen.
+„Parent lookup enabled.“ meldet die aktivierte Elternzuordnung.
+„Multiple birth, part 1.“ und „Multiple birth, part 2.“ melden die Fenster.
+„CAS dice image loaded.“ meldet eine geladene CAS-Grafik.
+„Using built-in dice button.“ meldet den Ersatzwürfel.
+„Inactive“ weist auf eine unpassende Version oder einen Konflikt hin.
+Im Protokoll stehen keine eingegebenen Namen.
+
+Die automatisierten Tests liefen in x86-Emulation mit beiden
+UC-Spielversionen und drei echten Namensdateien. Ein Lesetest hat
+die Namensabfragen beider TwoJeffs-Packages ausgewertet. Die daraus
+erzeugten Eingaben wurden mit dem Namenscontroller und der kompilierten
+ASI getestet. Dabei wurden Dateipfade, Windows-Funktionen, Sim-Profile
+und Grafikausgabe simuliert.
+Die Original-UI.package lag für den automatisierten Test nicht vor.
+Das Laden des Würfelbilds wurde mit synthetischen Bildressourcen unter
+derselben Kennung geprüft.
+
+Zum Entfernen das Spiel schließen und die ASI sowie gegebenenfalls die INI
+herausnehmen. Bereits gespeicherte Namen bleiben erhalten.

@@ -1,0 +1,26 @@
+Reference font
+
+Exact embedded OpenType/CFF subset from the user-provided
+MishkaMidsummer_BabyGenderChoice.asi (223744 bytes).
+Reference ASI SHA256:
+2fefb90d06b6cdd3aa237f66c00836a3967ca659899c34e7c20fa1b1afe8f1c9
+
+At preferred ASI VA 10029e6c is the font pointer 10029f10; the size pointer
+at 10029e70 refers to the length 10696 at 1002c8d8. The bytes are copied
+without modifying outlines, naming tables, metrics or copyright metadata.
+Family: BirthChoice Sims2 Heading. Style: Bold. 103 Unicode cmap entries.
+Subset covers printable ASCII, NBSP and German umlauts/eszett.
+Font SHA256:
+ef46d8d8e8ec90fd68269a3260073175f7a873c5d1778b948099a808ee392149
+
+The separate source OTF is omitted from this release.
+src/ui_font_data.h contains those same bytes for private in-memory Win32
+registration. No separate system font installation is required.
+This package does not include the BabyGenderChoice ASI or the game EXE.
+
+Original metadata retained in the font:
+
+Name ID 0: Copyright (c) 1990, 1995 Adobe Systems Incorporated.  All Rights Reserved.ITC Benguiat Gothic is a registered trademark of International Typeface Corporation.
+Modified by Christian Stratton for Maxis/Electronic Arts, Inc. 2003
+
+Name ID 10: Original Sims 2 glyph outlines; private dialog subset.
