@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.log
+*.o
+*.lib
+*.exe
+*.package
+*.zip
+.DS_Store
+Thumbs.db
+/Source/*.asi
+/Source/Preview_*.png
+/Source/fixtures/
+/Source/check_picker
+/Source/check_twojeffs
+/Source/batches.txt

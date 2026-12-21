@@ -1,0 +1,58 @@
+Baby Name Dice 0.5.2 Classic | UC x86 | offline checks
+PASS random initials. 12000 trials, A 4044 B 4069 Ä 3887. One or no available letters, case, siblings, punctuation and intact name bag.
+PASS manual override and final remaining entry across 256 seeds.
+PASS DBPF 20/24-byte indexes, QFS, languages, duplicate removal, invalid entries, Unicode, incomplete files, exact UI resource IDs.
+Input 1, male. Language 1, 999 unique first names. D 78, X 2.
+Input 1, female. Language 1, 996 unique first names. D 52, X 0.
+Input 2, male. Language 1, 2054 unique first names. D 121, X 7.
+Input 2, female. Language 1, 2951 unique first names. D 120, X 11.
+PASS all available names drawn once before refill, no immediate repeat across cycles, A-Z, twin exclusions and empty filters.
+199 calls to name_equal for 100 uninterrupted rolls. 2951 distinct test entries, seed 127.
+PASS both Apartment Life packages. Home Birth 0x1009 temporary IDs and naming branches.
+PASS occupied genetics slot left alone. Custom surname and default retained.
+PASS Sims2EP9.exe ASI base 0x10000000 build guards and conflicts
+PASS single surname read per parent for twins, parent IDs in both orders, same-sex parents, unavailable parent, unrelated child, failed generation, game default, Unicode, invalid/blank surname, draft persistence, rollback, stale surname and missing dispatcher.
+PASS 12 naming requests from 2 TwoJeffs input sets, including 2+1 and 2+2, repeated temp IDs, reversed child order and sibling exclusions.
+PASS next birth isolated, filtered slots, carrier-only 2+1 without parent data.
+PASS Sims2EP9.exe ASI base 0x10000000 build guards and conflicts
+PASS one load of the selected custom package per naming window, including first discovery.
+PASS native language ID and family mapping. Automatic DE and EN, single and twin cases. Read-only installation fallback and missing or invalid settings.
+PASS 12 comparisons against native OK. Panel reference count, identity, UTF-8 name, object label, binding, refresh, notification and result match. One window, no modal-close message.
+PASS Random and Zufall only change the initial. Empty and edited first names, last names, other twin, undo, counts and separate dice verified in English and German.
+PASS blank, invalid names, edit retry with no partial twin commits, UTF-8 errors, truncation refusal, manual undo, two independent fields, automatic duplicate exclusion.
+PASS original dialog fallback for unrelated targets, missing controls and profiles, setup failure, emergency close and missing game services.
+PASS all 54 combinations of sex and filter in the release build.
+PASS DE/EN, singles, twins, geometry at 96 to 192 dpi. Four fallback traces produced.
+PASS 8 multiple-birth traces, DE/EN, all sibling numbers, both parts, first and last names.
+PASS nested Downloads, game override, typed umlaut, automatic language, missing letter, picker cancellation, bad package, mixed sources, remembered selection, no files.
+PASS Sims2EP9.exe ASI base 0x10000000 build guards and conflicts
+PASS Sims2EP9.exe ASI base 0x10000000 build guards and conflicts
+PASS optional INI, configured preferred file, game names on startup and UI override.
+PASS 5-digit name counts and German/English thousands grouping.
+PASS Sims2EP9.exe ASI base 0x10000000 build guards and conflicts
+PASS synthetic CAS image lookup from base game, PNG and RLE TGA paths, idle, disabled, hover, pressed, clipping and cleanup. Graphics APIs simulated.
+PASS occupied genetics slot left alone. Custom surname and default retained.
+PASS Sims2EP9RPC.exe ASI base 0x39000000 build guards and conflicts
+PASS single surname read per parent for twins, parent IDs in both orders, same-sex parents, unavailable parent, unrelated child, failed generation, game default, Unicode, invalid/blank surname, draft persistence, rollback, stale surname and missing dispatcher.
+PASS 12 naming requests from 2 TwoJeffs input sets, including 2+1 and 2+2, repeated temp IDs, reversed child order and sibling exclusions.
+PASS next birth isolated, filtered slots, carrier-only 2+1 without parent data.
+PASS Sims2EP9RPC.exe ASI base 0x39000000 build guards and conflicts
+PASS one load of the selected custom package per naming window, including first discovery.
+PASS native language ID and family mapping. Automatic DE and EN, single and twin cases. Read-only installation fallback and missing or invalid settings.
+PASS 12 comparisons against native OK. Panel reference count, identity, UTF-8 name, object label, binding, refresh, notification and result match. One window, no modal-close message.
+PASS Random and Zufall only change the initial. Empty and edited first names, last names, other twin, undo, counts and separate dice verified in English and German.
+PASS blank, invalid names, edit retry with no partial twin commits, UTF-8 errors, truncation refusal, manual undo, two independent fields, automatic duplicate exclusion.
+PASS original dialog fallback for unrelated targets, missing controls and profiles, setup failure, emergency close and missing game services.
+PASS all 54 combinations of sex and filter in the release build.
+PASS DE/EN, singles, twins, geometry at 96 to 192 dpi. Four fallback traces produced.
+PASS 8 multiple-birth traces, DE/EN, all sibling numbers, both parts, first and last names.
+PASS nested Downloads, game override, typed umlaut, automatic language, missing letter, picker cancellation, bad package, mixed sources, remembered selection, no files.
+PASS Sims2EP9RPC.exe ASI base 0x39000000 build guards and conflicts
+PASS Sims2EP9RPC.exe ASI base 0x39000000 build guards and conflicts
+PASS optional INI, configured preferred file, game names on startup and UI override.
+PASS 5-digit name counts and German/English thousands grouping.
+PASS Sims2EP9RPC.exe ASI base 0x39000000 build guards and conflicts
+PASS synthetic CAS image lookup from base game, PNG and RLE TGA paths, idle, disabled, hover, pressed, clipping and cleanup. Graphics APIs simulated.
+SHA256 230a325490caecf5aa895dcc37af3f8c738fa354f2ab52febe0037727dd37c06
+Test doubles for Win32, controls, services, profiles, string helpers and saved data. No live birth test.
+PASS offline paint traces. Original sizes and label bounds checked by the Cairo renderer.
