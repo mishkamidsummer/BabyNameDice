@@ -150,9 +150,9 @@ https://simfileshare.net/download/1794562/
 AUTOMATISCHE SPRACHE
 
 Für beide Sprachen genügt dieselbe ASI. Beim Öffnen liest die Mod die
-aktuelle Spielsprache. Bei deutscher Spielsprache erscheint der Dialog
-auf Deutsch. Für Englisch und alle übrigen Sprachen erscheint er auf
-Englisch. Es gibt keinen Sprachknopf und keine Spracheinstellung in der INI.
+aktuelle Spielsprache. Der Dialog erscheint standardmäßig auf Englisch
+und wechselt bei deutscher Spielsprache zu Deutsch. Es gibt keinen
+Sprachknopf und keine Spracheinstellung in der INI.
 
 Wenn die laufende Spielversion keine gültige Sprachkennung meldet, liest
 die Mod die Spracheinstellung der Ultimate Collection aus der Windows-

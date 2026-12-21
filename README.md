@@ -1,34 +1,35 @@
 # Baby Name Dice
 
-**Mishka Midsummer · The Sims 2 Ultimate Collection · v0.7.0**
+**Mishka Midsummer · The Sims 2 Ultimate Collection · v0.7.0**  
+**Programming languages** · [C](./Source/src/baby_names.c) for the ASI · Python for packaging and tests · Bash for builds
 
 **[Download Baby Name Dice (ZIP)](https://github.com/mishkamidsummer/BabyNameDice/releases/download/v0.7.0/BabyNameDice-0.7.0-UC.zip)** · [Live.package (optional)](https://github.com/mishkamidsummer/BabyNameDice/releases/download/v0.7.0/Live.package)
 
 [English](#english) · [Deutsch](#deutsch) · [Live.package credits](#livepackage-credits) · [Release notes](https://github.com/mishkamidsummer/BabyNameDice/releases/tag/v0.7.0)
 
+## English
+
 Roll names for babies, puppies and kittens using the game’s name lists or your own.
 
 ![Baby naming dialog with a first-letter filter, dice and a custom surname](Vorschau/Preview_EN.png)
 
-<details>
-<summary><strong>Choose a theme · Design auswählen</strong></summary>
-
-![The four themes shown with baby and pet dialogs](Vorschau/Preview_EN_Themes.png)
-
-**English**  
-Open the INI next to the ASI. Under `[UI]`, change `Theme=Classic` to `Theme=Starship`, `Theme=Clean` or `Theme=Pink`, then restart the game. The setting applies to babies and pets.
-
-**Deutsch**  
-Öffne die INI neben der ASI. Ändere unter `[UI]` den Eintrag `Theme=Classic` in `Theme=Starship`, `Theme=Clean` oder `Theme=Pink` und starte das Spiel neu. Das Design gilt für Babys und Tiere.
-
-</details>
-
-## English
+*Dialog preview rendered with sample names.*
 
 Type a name or click the **dice**. Enter a first letter to narrow the suggestions, or leave it blank to use the whole list. **Random** changes only the letter. **Back** undoes the last roll.
 
 - For each **baby**, choose a genetic parent’s surname or enter your own. Name twins together. With TwoJeffs’ *Triplets & Quads*, you name triplets and quadruplets in two steps.
 - Name up to four **puppies or kittens** in one window. Each pet has a dice button that skips names already chosen for littermates.
+
+<details>
+<summary>Twins, puppies and kittens</summary>
+
+<img src="Vorschau/Preview_EN_Twins.png" width="620" alt="Naming twins">
+
+<img src="Vorschau/Preview_EN_Puppies.png" width="620" alt="Naming puppies">
+
+<img src="Vorschau/Preview_EN_Kittens.png" width="620" alt="Naming kittens">
+
+</details>
 
 **Installation** · Windows · SP9 1.17.0.66
 
@@ -43,10 +44,25 @@ Close the game and back up your neighbourhood. Extract **both files** from the Z
 
 ## Deutsch
 
+<img src="Vorschau/Preview_DE.png" width="670" alt="Namenswahl für ein Baby mit Würfel und Anfangsbuchstaben">
+
+*Vorschau des Namensdialogs.*
+
 Tippe einen Namen ein oder klicke auf den **Würfel**. Gib einen Anfangsbuchstaben vor oder lass das Feld leer, um aus der ganzen Liste zu würfeln. **Zufall** ändert nur den Buchstaben. **Zurück** macht den letzten Wurf rückgängig.
 
 - Für jedes **Baby** kannst du den Nachnamen eines genetischen Elternteils übernehmen oder einen eigenen eingeben. Zwillinge benennst du gemeinsam. Mit TwoJeffs’ *Triplets & Quads* benennst du Drillinge und Vierlinge in zwei Schritten.
 - Benenne bis zu vier **Welpen oder Kätzchen** in einem Fenster. Jedes Tier hat einen eigenen Würfel, der bereits vergebene Namen aus demselben Wurf überspringt.
+
+<details>
+<summary>Zwillinge, Welpen und Kätzchen</summary>
+
+<img src="Vorschau/Preview_DE_Twins.png" width="620" alt="Zwillinge benennen">
+
+<img src="Vorschau/Preview_DE_Puppies.png" width="620" alt="Welpen benennen">
+
+<img src="Vorschau/Preview_DE_Kittens.png" width="620" alt="Kätzchen benennen">
+
+</details>
 
 **Installation** · Windows · SP9 1.17.0.66
 
@@ -58,6 +74,19 @@ Schließe das Spiel und sichere deine Nachbarschaft. Entpacke **beide Dateien** 
 **Optionale Namensliste** · [Live.package](https://github.com/mishkamidsummer/BabyNameDice/releases/download/v0.7.0/Live.package) enthält Sim- und Tiernamen. Sichere die alte Namensdatei außerhalb des Spielordners und lege die neue in den Ordner `Downloads` von *Die Sims 2*. Verwende nur eine Version gleichzeitig.
 
 [Ausführliche Anleitung](Anleitung_DE.txt) · [Zwillinge](Vorschau/Preview_DE_Twins.png) · [Welpen](Vorschau/Preview_DE_Puppies.png) · [Kätzchen](Vorschau/Preview_DE_Kittens.png)
+
+<details>
+<summary><strong>Choose a theme · Design auswählen</strong></summary>
+
+![The four themes shown with baby and pet dialogs](Vorschau/Preview_EN_Themes.png)
+
+**English**  
+Open the INI next to the ASI. Under `[UI]`, change `Theme=Classic` to `Theme=Starship`, `Theme=Clean` or `Theme=Pink`, then restart the game. The setting applies to babies and pets.
+
+**Deutsch**  
+Öffne die INI neben der ASI. Ändere unter `[UI]` den Eintrag `Theme=Classic` in `Theme=Starship`, `Theme=Clean` oder `Theme=Pink` und starte das Spiel neu. Das Design gilt für Babys und Tiere.
+
+</details>
 
 ## Live.package credits
 

@@ -121,9 +121,9 @@ https://simfileshare.net/download/1794562/
 AUTOMATIC LANGUAGE
 
 The same ASI supports both languages. Each time the window opens, the
-mod checks the active game language. German games get German text.
-English and all other game languages get English text. No language
-button, additional file or INI entry is needed.
+mod checks the active game language. The dialog uses English by default
+and switches to German when you play in German. No language button,
+additional file or INI entry is needed.
 
 When the running game cannot report a valid language, the plugin reads
 the Ultimate Collection language setting from the Windows registry.
