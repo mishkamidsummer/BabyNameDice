@@ -1,103 +1,87 @@
-<h1 align="center">Baby Name Dice</h1>
+# Baby Name Dice
 
-<p align="center">
-  <strong>The Sims 2 Ultimate Collection</strong> · Windows · Mishka Midsummer
-</p>
+**Mishka Midsummer · The Sims 2 Ultimate Collection · v0.7.0**
 
-<p align="center">
-  Roll the dice to name babies, puppies and kittens.<br>
-  Würfle Namen für Babys, Welpen und Kätzchen.
-</p>
+**[Download Baby Name Dice (ZIP)](https://github.com/mishkamidsummer/BabyNameDice/releases/download/v0.7.0/BabyNameDice-0.7.0-UC.zip)** · [Live.package (optional)](https://github.com/mishkamidsummer/BabyNameDice/releases/download/v0.7.0/Live.package)
 
-<p align="center">
-  <strong><a href="https://github.com/mishkamidsummer/BabyNameDice/releases/download/v0.7.0/BabyNameDice-0.7.0-UC.zip">Download v0.7.0 (ZIP)</a></strong><br>
-  <a href="#deutsch">Deutsch</a> · <a href="#installation">Installation</a> · <a href="#english">English</a>
-</p>
+[English](#english) · [Deutsch](#deutsch) · [Live.package credits](#livepackage-credits) · [Release notes](https://github.com/mishkamidsummer/BabyNameDice/releases/tag/v0.7.0)
 
-![Baby dialogs in Classic and Starship, a puppy in Clean and a kitten in Pink](Vorschau/Preview_EN_Themes.png)
+Roll names for babies, puppies and kittens using the game’s name lists or your own.
+
+![Baby naming dialog with a first-letter filter, dice and a custom surname](Vorschau/Preview_EN.png)
 
 <details>
-<summary><strong>Design wechseln · Change theme</strong></summary>
+<summary><strong>Choose a theme · Design auswählen</strong></summary>
 
-In der INI unter `[UI]` steht `Theme=Classic`. Ersetze `Classic` durch `Starship`, `Clean` oder `Pink` und starte das Spiel neu. Das Design gilt für Babys und Tiere.
+![The four themes shown with baby and pet dialogs](Vorschau/Preview_EN_Themes.png)
 
-In the INI, find `Theme=Classic` under `[UI]`. Replace `Classic` with `Starship`, `Clean` or `Pink` and restart the game. The theme applies to babies and pets.
+**English**  
+Open the INI next to the ASI. Under `[UI]`, change `Theme=Classic` to `Theme=Starship`, `Theme=Clean` or `Theme=Pink`, then restart the game. The setting applies to babies and pets.
 
-</details>
-
-<details>
-<summary><strong>Weitere Vorschauen · More previews</strong></summary>
-
-![Zwillinge mit getrennten Vor- und Nachnamen im deutschen Dialog](Vorschau/Preview_DE_Twins.png)
-
-![Four kittens with individual dice and a shared confirmation button](Vorschau/Preview_EN_Kittens.png)
-
-| Deutsch | English |
-| --- | --- |
-| [Baby](Vorschau/Preview_DE.png) · [Zwillinge](Vorschau/Preview_DE_Twins.png) | [Baby](Vorschau/Preview_EN.png) · [Twins](Vorschau/Preview_EN_Twins.png) |
-| [Drillinge](Vorschau/Preview_DE_Triplets_2.png) · [Vierlinge](Vorschau/Preview_DE_Quads_2.png) | [Triplets](Vorschau/Preview_EN_Triplets_2.png) · [Quadruplets](Vorschau/Preview_EN_Quads_2.png) |
-| [Welpen](Vorschau/Preview_DE_Puppies.png) · [Kätzchen](Vorschau/Preview_DE_Kittens.png) | [Puppies](Vorschau/Preview_EN_Puppies.png) · [Kittens](Vorschau/Preview_EN_Kittens.png) |
-
-[Alle Vorschauen · Full gallery](Vorschau)
+**Deutsch**  
+Öffne die INI neben der ASI. Ändere unter `[UI]` den Eintrag `Theme=Classic` in `Theme=Starship`, `Theme=Clean` oder `Theme=Pink` und starte das Spiel neu. Das Design gilt für Babys und Tiere.
 
 </details>
-
-## Installation
-
-Schließe das Spiel, sichere deine Nachbarschaft und entpacke **beide Dateien** in den passenden Ordner.  
-Close the game, back up your neighbourhood and extract **both files** to the folder for your loader.
-
-| ASI loader | Ordner · Folder |
-| --- | --- |
-| Sims2RPC | `Fun with Pets\SP9\TSBin\mods` |
-| Ultimate ASI Loader<br>(`dsound.dll`) | `Fun with Pets\SP9\TSBin` |
-
-<details>
-<summary><strong>Updates · Namenslisten · Name lists</strong></summary>
-
-Ersetze beim Update die bisherige ASI und übernimm eigene Pfade aus deiner INI. Namensdateien wie `Live.package` und TwoJeffs’ *Triplets & Quads* bleiben in `Downloads`. Für Babys und Tiere kannst du jeweils die Spielnamen oder eine eigene Liste wählen.
-
-Replace the old ASI and keep any custom paths in your INI. Leave name packages such as `Live.package` and TwoJeffs’ *Triplets & Quads* in `Downloads`. Choose the game’s names or a custom list separately for babies and pets.
-
-</details>
-
-## Deutsch
-
-Gib einen Namen ein oder klicke auf den **Würfel**. Mit **D** als Anfangsbuchstaben bekommst du Vorschläge wie *Dahlia*. Ohne Buchstaben würfelst du aus der ganzen Liste. **Zufall** ändert nur den Buchstaben.
-
-- Für jedes **Baby** kannst du den Nachnamen eines genetischen Elternteils übernehmen oder einen eigenen eingeben. Zwillinge benennst du zusammen, Drillinge und Vierlinge mit TwoJeffs’ *Triplets & Quads* in zwei Schritten.
-- Benenne bis zu vier **Welpen oder Kätzchen** in einem Fenster. Der Würfel überspringt bereits vergebene Namen aus demselben Wurf.
-
-[Ausführliche Anleitung](Anleitung_DE.txt)
 
 ## English
 
-Type a name or click the **dice**. Enter **D** to roll names like *Dahlia*, or leave the letter field empty to use the whole list. **Random** changes only the letter.
+Type a name or click the **dice**. Enter a first letter to narrow the suggestions, or leave it blank to use the whole list. **Random** changes only the letter. **Back** undoes the last roll.
 
-- For each **baby**, choose a genetic parent’s surname or type your own. Name twins together, or name triplets and quadruplets in two steps with TwoJeffs’ *Triplets & Quads*.
-- Name up to four **puppies or kittens** in one window. The dice skip names already chosen for littermates.
+- For each **baby**, choose a genetic parent’s surname or enter your own. Name twins together. With TwoJeffs’ *Triplets & Quads*, you name triplets and quadruplets in two steps.
+- Name up to four **puppies or kittens** in one window. Each pet has a dice button that skips names already chosen for littermates.
 
-[Full English guide](Readme_EN.txt)
+**Installation** · Windows · SP9 1.17.0.66
+
+Close the game and back up your neighbourhood. Extract **both files** from the ZIP into the folder for your ASI loader. Replace any previous ASI and keep your custom paths when updating the INI.
+
+- **Sims2RPC** — `Fun with Pets\SP9\TSBin\mods`
+- **Ultimate ASI Loader** (`dsound.dll`) — `Fun with Pets\SP9\TSBin`
+
+**Optional name list** · [Live.package](https://github.com/mishkamidsummer/BabyNameDice/releases/download/v0.7.0/Live.package) contains Sim and pet names. Back up your old name package outside the game folder, then place the new file in your Sims 2 `Downloads` folder. Use only one version at a time.
+
+[Full guide](Readme_EN.txt) · [Twins](Vorschau/Preview_EN_Twins.png) · [Puppies](Vorschau/Preview_EN_Puppies.png) · [Kittens](Vorschau/Preview_EN_Kittens.png)
+
+## Deutsch
+
+Tippe einen Namen ein oder klicke auf den **Würfel**. Gib einen Anfangsbuchstaben vor oder lass das Feld leer, um aus der ganzen Liste zu würfeln. **Zufall** ändert nur den Buchstaben. **Zurück** macht den letzten Wurf rückgängig.
+
+- Für jedes **Baby** kannst du den Nachnamen eines genetischen Elternteils übernehmen oder einen eigenen eingeben. Zwillinge benennst du gemeinsam. Mit TwoJeffs’ *Triplets & Quads* benennst du Drillinge und Vierlinge in zwei Schritten.
+- Benenne bis zu vier **Welpen oder Kätzchen** in einem Fenster. Jedes Tier hat einen eigenen Würfel, der bereits vergebene Namen aus demselben Wurf überspringt.
+
+**Installation** · Windows · SP9 1.17.0.66
+
+Schließe das Spiel und sichere deine Nachbarschaft. Entpacke **beide Dateien** aus der ZIP in den Ordner deines ASI-Loaders. Ersetze beim Update die bisherige ASI und übernimm eigene Pfade aus deiner INI.
+
+- **Sims2RPC** — `Fun with Pets\SP9\TSBin\mods`
+- **Ultimate ASI Loader** (`dsound.dll`) — `Fun with Pets\SP9\TSBin`
+
+**Optionale Namensliste** · [Live.package](https://github.com/mishkamidsummer/BabyNameDice/releases/download/v0.7.0/Live.package) enthält Sim- und Tiernamen. Sichere die alte Namensdatei außerhalb des Spielordners und lege die neue in den Ordner `Downloads` von *Die Sims 2*. Verwende nur eine Version gleichzeitig.
+
+[Ausführliche Anleitung](Anleitung_DE.txt) · [Zwillinge](Vorschau/Preview_DE_Twins.png) · [Welpen](Vorschau/Preview_DE_Puppies.png) · [Kätzchen](Vorschau/Preview_DE_Kittens.png)
+
+## Live.package credits
+
+**[Mishka Midsummer](https://github.com/mishkamidsummer)** selected the names, added new ones and combined the lists for The Sims 2.  
+**Mishka Midsummer** hat die Namen ausgewählt, eigene ergänzt und die Listen für Die Sims 2 zusammengeführt.
+
+- **TuxxedoCat** · [Better Townie Naming](https://modthesims.info/d/606507/better-townie-naming-1000-different-names.html) · The Sims 2
+- **jordi** · [More standard Pet names](https://modthesims.info/d/207539/more-standard-pet-names.html) · The Sims 2
+- **Cowplant’s Cake** · [New Random Names](https://modthesims.info/d/633909/new-townie-and-random-names.html) · The Sims 4
 
 ---
 
-[v0.7.0 release notes](https://github.com/mishkamidsummer/BabyNameDice/releases/tag/v0.7.0) · [v0.5.2 Classic](https://github.com/mishkamidsummer/BabyNameDice/releases/tag/v0.5.2)
-
 <details>
-<summary><strong>Project files · Tests · Credits</strong></summary>
+<summary><strong>Project files and tests · Projektdateien und Tests</strong></summary>
 
-**Windows · Ultimate Collection · SP9 1.17.0.66**  
-C (ASI) · Python (tests) · Bash (build)
-
-[Source code](Source/src) · [Build guide](Source/BUILD.md) · [TwoJeffs compatibility](Source/BUILD.md#twojeffs-support) · [Tests](Source/tests) · [Results](Source/VALIDATION.txt) · [INI](Optional/MishkaMidsummer_BabyNameDice_UC.ini)
-
-Die Namensvergabe wurde für Babys in v0.5.2 und für Tiere in v0.6.0 im Spiel bestätigt. Die Designauswahl in v0.7.0 wurde bisher nur in x86-Emulation getestet. Die Vorschauen wurden außerhalb des Spiels gerendert.
+[Source code](Source/src) · [Build guide](Source/BUILD.md) · [Tests](Source/tests) · [Results](Source/VALIDATION.txt) · [Gallery](Vorschau) · [v0.5.2 Classic](https://github.com/mishkamidsummer/BabyNameDice/releases/tag/v0.5.2)
 
 Baby naming in v0.5.2 and pet naming in v0.6.0 were confirmed in game. The v0.7.0 theme selector has only been tested in x86 emulation. The previews were rendered outside the game.
 
-[Schrift · Font](Source/FONT_PROVENANCE.txt) · [Grafikvorlagen · Artwork](Source/BUILD.md#sources-and-artwork)
+Die Namensvergabe wurde für Babys in v0.5.2 und für Tiere in v0.6.0 im Spiel bestätigt. Die Designauswahl in v0.7.0 wurde bisher nur in x86-Emulation getestet. Die Vorschauen wurden außerhalb des Spiels gerendert.
+
+[Font](Source/FONT_PROVENANCE.txt) · [Artwork](Source/BUILD.md#sources-and-artwork) · [TwoJeffs compatibility](Source/BUILD.md#twojeffs-support)
 
 </details>
 
-*Die Mod, der Quellcode, die Tests und die Dokumentation wurden vollständig mit KI erstellt.*  
-*The mod, source code, tests and documentation were entirely AI-generated.*
+*Baby Name Dice, its source code, tests and documentation were entirely AI-generated.*  
+*Baby Name Dice, der Quellcode, die Tests und die Dokumentation wurden vollständig mit KI erstellt.*
